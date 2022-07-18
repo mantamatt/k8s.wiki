@@ -4,7 +4,7 @@
 
 Get Kubernetes CA fles from control plane node
 
-	mkdir rbas
+	mkdir rbac
 	cd rbac
 	sudo cp /etc/kubernetes/pki/ca* .
 
