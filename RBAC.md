@@ -19,7 +19,6 @@ Generate CSR (note what you enter in the CN value is what the RBAC works on , la
 
 	openssl req -new -key dev.key  -out dev.csr -subj "/CN=Mob Dev/O=Mobileum"
 
-	kubectl config set-credentials dev --client-certificate dev.crt --client-key=dev.key --embed-certs=true
 
 Sign certificate
 	 openssl x509 -req -in dev.csr -CA ca.crt -CAkey ca.key -CAcreateserial -out dev.crt -days 3650
