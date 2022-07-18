@@ -36,7 +36,7 @@ And create an initial file using the server details from a working config. For e
 	kubectl config set-credentials dev --client-certificate dev.crt --client-key=dev.key --embed-certs=true
 
 > Add 
->	--namespace-nsname 
+>	--namespace=nsname 
 >to force  user's initial namespace
 
 
