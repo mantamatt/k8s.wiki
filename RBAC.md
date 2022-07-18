@@ -74,7 +74,7 @@ devclusterole.yaml
 	  name: manage-dev
 	rules:
 	- apiGroups: [""]
-	  resources: ["pods", "pods/exec", "replicationcontrollers", "services"]
+	  resources: ["pods", "pods/exec", "pods/log", "replicationcontrollers", "services"]
 	  verbs: ["get", "watch", "list", "create", "apply", "delete"]
 	- apiGroups: ["apps"]
 	  resources: ["deployments", "daemonsets", "replicasets", "statefulsets"]
