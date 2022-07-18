@@ -3,6 +3,7 @@
 ## Generate Certificates to use in KUBECONFIG
 
 Get Kubernetes CA fles from control plane node
+
 	mkdir rbas
 	cd rbac
 	sudo cp /etc/kubernetes/pki/ca* .
