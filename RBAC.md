@@ -16,6 +16,7 @@ create a cert signed by k8s CA
 	openssl genrsa -out dev.key 2048
 
 Generate CSR (note what you enter in the CN value is what the RBAC works on , later)
+
 	openssl req -new -key dev.key  -out dev.csr -subj "/CN=Mob Dev/O=Mobileum"
 
 	kubectl config set-credentials dev --client-certificate dev.crt --client-key=dev.key --embed-certs=true
